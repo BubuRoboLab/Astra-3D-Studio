@@ -1,0 +1,9 @@
+setuptools==69.5.1
+numpy==1.26.4
+pillow>=10,<13
+plyfile==1.1.2
+tqdm>=4.66,<5
+imageio-ffmpeg==0.6.0
+ninja>=1.11,<2
+requests>=2.32,<3
+typing-extensions>=4.8,<5
